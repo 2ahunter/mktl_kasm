@@ -5,10 +5,10 @@
 #include <time.h>
 
 #define NUM_CHANNELS 8
-#define PROTOCOL_VERSION 1
+#define PROTOCOL_VERSION 2
 #define PROTOCOL_END_1 0xDE
 #define PROTOCOL_END_2 0xAD
-#define ZERO_CODE (1<<15) // Midpoint code for 16-bit DAC (0-65535)
+#define ZERO_CODE (1<<15) // Midpoint code for 16-bit command reference
 
 enum {
     CHANNEL_0 = 0,

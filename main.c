@@ -30,7 +30,7 @@
 /********** Module level variables ***************************/
 extern int UDP_fd; // file descriptor for the UDP socket, set by UDP_init()
 uint8_t running = TRUE; // set flag to false to terminate the threads and exit the program
-char ip_addr[80] = "128.114.22.67";
+char ip_addr[80] = "128.114.22.99";
 // char ip_addr[80] = "127.0.0.0";
 
 char port[20] = "5001";
@@ -40,7 +40,8 @@ int start = ZERO_CODE; // start command value
 int end = ZERO_CODE; // end command value
 int stride = 1; // command increment
 int period = MIN_PERIOD; // period in nanoseconds for sending commands
-enum {FILTER_0, FILTER_1, FILTER_2, FILTER_3, FILTER_4} filter_select; // filter selection for the DAC
+// Unimplemented filtering of command values
+enum {FILTER_0, FILTER_1, FILTER_2, FILTER_3, FILTER_4} filter_select; 
 static const double no_filter_coefs[2] = {0,1.0};
 const double *coefs = no_filter_coefs;
 struct timespec start_time={0};
